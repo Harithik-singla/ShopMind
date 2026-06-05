@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model weights (too large for GitHub — use HuggingFace Hub or Git LFS)
+models/intent_classifier/*.bin
+models/intent_classifier/*.pt
+models/intent_classifier/*.safetensors
+models/ner_model/*.bin
+models/ner_model/*.pt
+models/ner_model/*.safetensors
+
+# Keep config files in models/
+!models/intent_classifier/config.json
+!models/intent_classifier/tokenizer_config.json
+!models/ner_model/config.json
+
+# Raw data downloads (too large)
+data/raw/
+
+# Environment variables
+.env
+*.env
+
+# Weights & Biases
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+logs/
